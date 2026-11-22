@@ -43,34 +43,40 @@
     <!-- JSON-LD for SEO -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org/",
+      "@context": "https://schema.org",
       "@type": "ContactPage",
+      "@id": "https://shalukagimhan.com/contact#contactpage",
       "name": "Contact & Socials - Shaluka Gimhan",
       "url": "https://shalukagimhan.com/contact",
       "description": "Get in touch with Shaluka Gimhan (sh4lu-z) via email, WhatsApp, Telegram, or social media.",
       "mainEntity": {
         "@type": "Person",
+        "@id": "https://shalukagimhan.com/#person",
         "name": "Shaluka Gimhan",
         "alternateName": "sh4lu-z",
         "url": "https://shalukagimhan.com/",
         "image": "https://shalukagimhan.com/images/photo.png",
-        "email": "mailto:hello@shalukagimhan.com",
-        "telephone": "+94761358233",
-        "sameAs": [
-          "https://github.com/sh4lu-z",
-          "https://t.me/sh4lu_z",
-          "https://wa.me/94761358233",
-          "https://huggingface.co/sh4lu-z",
-          "https://x.com/sh4lu_z",
-          "https://dev.to/shaluka",
-          "https://lk.linkedin.com/in/sh4lu-z",
-          "https://medium.com/@shalukagimhan",
-          "https://www.youtube.com/@sh4lu_z",
-          "https://bsky.app/profile/sh4lu-z.bsky.social"
-        ]
-      }
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "Professional inquiries",
+          "email": "hello@shalukagimhan.com",
+          "url": "https://wa.me/94761358233"
+        }
+      },
+      "sameAs": [
+        "https://github.com/sh4lu-z",
+        "https://t.me/sh4lu_z",
+        "https://huggingface.co/sh4lu-z",
+        "https://x.com/sh4lu_z",
+        "https://dev.to/shaluka",
+        "https://lk.linkedin.com/in/sh4lu-z",
+        "https://medium.com/@shalukagimhan",
+        "https://www.youtube.com/@sh4lu_z",
+        "https://bsky.app/profile/sh4lu-z.bsky.social"
+      ]
     }
-    </script>
+  }
+</script>
 
 </head>
 
