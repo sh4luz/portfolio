@@ -47,127 +47,169 @@
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-    <!-- JSON-LD for SEO -->
-    <script type="application/ld+json">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Person",
-          "@id": "https://shalukagimhan.com/#person",
-          "name": "Shaluka Gimhan",
-          "alternateName": [
-            "sh4lu_z",
-            "sh4lu-z",
-            "sh4lu",
-            "Shaluka",
-            "Gimhan",
-            "Shalu",
-            "s4z"
+      "@type": "WebSite",
+      "@id": "https://shalukagimhan.com/#website",
+      "url": "https://shalukagimhan.com/",
+      "name": "Shaluka Gimhan",
+      "description": "Official website of Shaluka Gimhan, featuring personal information, AI and cybersecurity interests, models, datasets, and projects.",
+      "publisher": {
+        "@id": "https://shalukagimhan.com/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://shalukagimhan.com/#webpage",
+      "url": "https://shalukagimhan.com/",
+      "name": "Shaluka Gimhan - Official Website",
+      "isPartOf": {
+        "@id": "https://shalukagimhan.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://shalukagimhan.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://shalukagimhan.com/#person",
+      "name": "Shaluka Gimhan",
+      "alternateName": [
+        "sh4lu-z",
+        "Gimhan Shaluka",
+        "Gimhan",
+        "sh4lu_z",
+        "s4z"
       ],
       "url": "https://shalukagimhan.com/",
       "image": [
         "https://shalukagimhan.com/images/photo.png",
         "https://shalukagimhan.com/images/logo.png"
       ],
-      "jobTitle": "Tech Innovator, Full-Stack Developer & AI Specialist",
-      "description": "I am a student from Sri Lanka focused on AI development and cybersecurity. I build automated tools and explore secure coding practices to create better digital experiences.",
+      "jobTitle": "Full-Stack Developer & AI Researcher student",
+      "birthDate": "2008-04-21",
+      "description": "Shaluka Gimhan is a student from Sri Lanka focused on neural networks, artificial intelligence, and cybersecurity, building automated tools, AI models, and open-source software.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Anuradhapura",
         "addressCountry": "Sri Lanka"
       },
-      "brand": {
-        "@type": "Brand",
-        "name": "Syntiox",
-        "alternateName": "Syntiox Research"
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://shalukagimhan.com/"
-      },
-      "memberOf": {
-        "@type": "Organization",
-        "name": "Syntiox"
-      },
+      "sameAs": [
+        "https://github.com/sh4lu-z",
+        "https://huggingface.co/sh4lu-z",
+        "https://www.linkedin.com/in/shalukagimhan",
+        "https://dev.to/shaluka",
+        "https://medium.com/@shalukagimhan",
+        "https://www.kaggle.com/shalukagimhansh4luz",
+        "https://www.youtube.com/@sh4lu_z",
+        "https://x.com/sh4lu_z",
+        "https://bsky.app/profile/sh4lu-z.bsky.social",
+        "https://tryhackme.com/p/sh4luz",
+        "https://t.me/sh4lu_z",
+        "https://www.instagram.com/sh4lu_z1",
+        "https://www.facebook.com/sh4lu.z",
+        "https://www.tiktok.com/@sh4lu_z"
+      ],
       "knowsLanguage": [
         "English",
         "Sinhala"
       ],
-      "hasOccupation": {
-        "@type": "Occupation",
-        "name": "Tech Innovator",
-        "occupationLocation": {
-          "@type": "City",
-          "name": "Anuradhapura"
-        },
-        "description": "Building AI-powered automation tools and cybersecurity frameworks."
-      },
       "knowsAbout": [
-        "Cipher-MD WhatsApp Automation",
-        "Syntiox CORE Agentic AI",
-        "Iron-Breaker Security Suite",
-        "SimpleNN Sentiment Analysis",
-        "PixelVault Photo Gallery",
+        "Artificial Intelligence",
+        "Neural Networks",
+        "Machine Learning",
+        "Deep Learning",
+        "Large Language Models",
+        "Natural Language Processing",
+        "Sinhala Language Technology",
         "AI Model Pre-training",
-        "Large Language Models (LLMs)",
-        "Natural Language Processing (NLP)",
-        "WhatsApp Bot Development",
+        "LLM Fine-tuning",
+        "Cybersecurity",
         "Ethical Hacking",
         "Penetration Testing",
+        "Open Source Software",
+        "Software Development",
         "Rust",
         "Node.js",
         "Python",
-        "Cybersecurity",
-        "Linux Administration",
         "API Development",
-        "RESTful Services",
-        "Machine Learning",
-        "Database Management"
+        "Linux Administration"
       ],
+      "affiliation": {
+        "@id": "https://syntiox.top/#organization"
+      },
+      "subjectOf": [
+        {
+          "@id": "https://sh4lu-z.github.io/#website"
+        },
+        {
+          "@id": "https://sh4lu-z-projects.vercel.app/#webpage"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://shalukagimhan.com/#webpage"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://syntiox.top/#organization",
+      "name": "Syntiox",
+      "alternateName": "Syntiox Research",
+      "url": "https://syntiox.top/",
+      "description": "An AI research and engineering organization focused on localized language models, autonomous agent workflows, and developer infrastructure.",
       "sameAs": [
-        "https://github.com/sh4lu-z",
-        "https://t.me/sh4lu_z",
-        "https://huggingface.co/sh4lu-z",
-        "https://x.com/sh4lu_z",
-        "https://dev.to/shaluka",
-        "https://www.instagram.com/sh4lu_z1",
-        "https://www.youtube.com/@sh4lu_z",
-        "https://www.linkedin.com/in/shalukagimhan",
-        "https://medium.com/@shalukagimhan",
-        "https://www.kaggle.com/shalukagimhansh4luz",
-        "https://forem.com/sh4lu_z",
-        "https://www.facebook.com/sh4lu.z",
-        "https://www.tiktok.com/@sh4lu_z"
-      ]
+        "https://github.com/Syntiox"
+      ],
+      "founder": {
+        "@id": "https://shalukagimhan.com/#person"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sh4lu-z.github.io/#website",
+      "url": "https://sh4lu-z.github.io/",
+      "name": "Shaluka Gimhan's Blog",
+      "description": "Personal blog by Shaluka Gimhan featuring thoughts, code, and technical writing.",
+      "publisher": {
+        "@id": "https://shalukagimhan.com/#person"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://sh4lu-z-projects.vercel.app/#webpage",
+      "url": "https://sh4lu-z-projects.vercel.app/",
+      "name": "Shaluka Gimhan Project Directory",
+      "description": "A curated directory of Shaluka Gimhan's digital platforms, software projects, and development tools.",
+      "about": {
+        "@id": "https://shalukagimhan.com/#person"
+      },
+      "creator": {
+        "@id": "https://shalukagimhan.com/#person"
+      }
     },
     {
       "@type": "WebApplication",
-      "@id": "https://cipher-md.syntiox.top/#software",
+      "@id": "https://md.s4z.top/#software",
       "name": "Cipher-MD",
-      "url": "https://cipher-md.syntiox.top/",
+      "url": "https://md.s4z.top/",
       "description": "A high-performance, secure WhatsApp automation system for efficient multitasking.",
       "applicationCategory": "CommunicationApplication",
       "operatingSystem": "Web browser",
       "creator": {
         "@id": "https://shalukagimhan.com/#person"
-      },
-      "author": {
-        "@id": "https://shalukagimhan.com/#person"
       }
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://github.com/sh4lu-z/Syntiox-CORE#software",
+      "@id": "https://syntiox.github.io/syntioxcore/#software",
       "name": "Syntiox CORE",
-      "url": "https://github.com/sh4lu-z/Syntiox-CORE",
-      "description": "An autonomous Agentic AI system that dynamically routes intents, leverages context memory, and controls complex subsystems on behalf of the user.",
+      "url": "https://syntiox.github.io/syntioxcore/",
+      "description": "An autonomous Agentic AI system that dynamically routes intents, leverages context memory, and controls complex subsystems.",
       "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Not specified",
       "creator": {
-        "@id": "https://shalukagimhan.com/#person"
-      },
-      "author": {
         "@id": "https://shalukagimhan.com/#person"
       }
     },
@@ -176,13 +218,10 @@
       "@id": "https://github.com/sh4lu-z/Iron-breaker#software",
       "name": "Iron-Breaker",
       "url": "https://github.com/sh4lu-z/Iron-breaker",
-      "description": "A high-speed, AI-powered Rust security suite for Red Teams, featuring asynchronous scanning, web exploitation, and C2 capabilities.",
+      "description": "A high-speed, AI-powered Rust security suite for Red Teams, featuring asynchronous scanning and web exploitation capabilities.",
       "applicationCategory": "SecurityApplication",
-      "operatingSystem": "Operating systems supported by Rust and Cargo",
+      "operatingSystem": "Cross-platform",
       "creator": {
-        "@id": "https://shalukagimhan.com/#person"
-      },
-      "author": {
         "@id": "https://shalukagimhan.com/#person"
       }
     },
@@ -191,13 +230,10 @@
       "@id": "https://github.com/sh4lu-z/SimpleNN#software",
       "name": "SimpleNN",
       "url": "https://github.com/sh4lu-z/SimpleNN",
-      "description": "An educational, beginner-friendly sandbox comparing traditional Machine Learning and Deep Learning approaches for sentiment analysis.",
+      "description": "An educational sandbox comparing traditional Machine Learning and Deep Learning approaches for sentiment analysis.",
       "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Operating systems supported by Python and Jupyter Notebook",
+      "operatingSystem": "Cross-platform",
       "creator": {
-        "@id": "https://shalukagimhan.com/#person"
-      },
-      "author": {
         "@id": "https://shalukagimhan.com/#person"
       }
     },
@@ -211,8 +247,17 @@
       "operatingSystem": "Web browser",
       "creator": {
         "@id": "https://shalukagimhan.com/#person"
-      },
-      "author": {
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://mail.s4z.top/#software",
+      "name": "SynMail | Instant 10-Min Temp Mail & Custom Addresses",
+      "url": "https://mail.s4z.top/",
+      "description": "Receive emails instantly with 10-minute disposable addresses or sign in to claim permanent custom @mail.s4z.top inboxes with SynMail.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web browser",
+      "creator": {
         "@id": "https://shalukagimhan.com/#person"
       }
     },
@@ -221,13 +266,10 @@
       "@id": "https://pixelvault.s4z.top/#software",
       "name": "PixelVault",
       "url": "https://pixelvault.s4z.top/",
-      "description": "A premium photo gallery web application.",
+      "description": "A photo gallery web application.",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Web browser",
       "creator": {
-        "@id": "https://shalukagimhan.com/#person"
-      },
-      "author": {
         "@id": "https://shalukagimhan.com/#person"
       }
     }
