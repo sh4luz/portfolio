@@ -22,24 +22,33 @@ async function fetchYouTubeVideos() {
 
     try {
         const response = await fetch(apiUrl);
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+        }
         const data = await response.json();
 
         if (data.status === 'ok' && data.items && data.items.length > 0) {
-
             container.innerHTML = '';
 
             data.items.forEach(item => {
+                const highResThumb = (item.thumbnail || '').replace('hqdefault', 'mqdefault');
 
-                const highResThumb = item.thumbnail.replace('hqdefault', 'mqdefault');
+                const link = document.createElement('a');
+                link.href = item.link || '#';
+                link.className = 'video-card';
+                link.target = '_blank';
+                link.rel = 'noopener noreferrer';
 
-                const videoHTML = `
-                    <a href="${item.link}" class="video-card" target="_blank" rel="noopener noreferrer">
-                        <img src="${highResThumb}" alt="${item.title}" loading="lazy">
-                        <p>${item.title}</p>
-                    </a>
-                `;
+                const img = document.createElement('img');
+                img.src = highResThumb;
+                img.alt = item.title || '';
+                img.loading = 'lazy';
 
-                container.insertAdjacentHTML('beforeend', videoHTML);
+                const title = document.createElement('p');
+                title.textContent = item.title || '';
+
+                link.append(img, title);
+                container.appendChild(link);
             });
 
             console.log('YouTube videos loaded successfully!');
